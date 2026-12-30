@@ -1,2 +1,2 @@
-# arel
-Project Arel
+# windmac
+Project Windmac
